@@ -8,26 +8,24 @@ import BlogPreview from './components/BlogPreview';
 import ImageGallery from './(pages)/gallery.php/Gallery';
 
 export const metadata = {
-  title: "Hotel Inner Circle | Luxury Stay in Somajiguda, Hyderabad",
+  title: "Hotel in Somajiguda, Hyderabad | Hotel Inner Circle",
   description:
-    "Hotel Inner Circle, Somajiguda Hyderabad – offering luxury rooms, premium suites, elegant banquet halls, and warm hospitality. Book your stay at the best price with modern amenities.",
+    "Stay at Hotel Inner Circle on Raj Bhavan Road, Somajiguda, Hyderabad. Comfortable rooms & suites, Ice & Spice restaurant and banquet halls. Book direct.",
   keywords: [
-    "Hotel Inner Circle",
     "hotel in Somajiguda Hyderabad",
-    "luxury hotel Hyderabad",
-    "premium rooms Hyderabad",
-    "hotel booking Hyderabad",
-    "banquet hall Hyderabad",
-    "hotel near Punjagutta",
-    "affordable hotel Hyderabad",
+    "hotel in Hyderabad",
+    "Hotel Inner Circle Hyderabad",
+    "hotels near Raj Bhavan Road",
+    "hotels near Punjagutta",
+    "Hyderabad hotel booking",
   ],
   alternates: {
     canonical: "https://hotelinnercircle.in/",
   },
   openGraph: {
-    title: "Hotel Inner Circle | Luxury Stay in Somajiguda, Hyderabad",
+    title: "Hotel in Somajiguda, Hyderabad | Hotel Inner Circle",
     description:
-      "Experience premium rooms, elegant banquet facilities, and luxury comfort at Hotel Inner Circle, Somajiguda Hyderabad. Book now for the best stay.",
+      "Stay at Hotel Inner Circle on Raj Bhavan Road, Somajiguda, Hyderabad. Comfortable rooms & suites, Ice & Spice restaurant and banquet halls. Book direct.",
     url: "https://hotelinnercircle.in",
     siteName: "Hotel Inner Circle",
     images: [
@@ -43,9 +41,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hotel Inner Circle | Luxury Stay in Somajiguda, Hyderabad",
+    title: "Hotel in Somajiguda, Hyderabad | Hotel Inner Circle",
     description:
-      "Luxury rooms, elegant banquet halls, and modern amenities at Hotel Inner Circle, Somajiguda Hyderabad. Book your stay now.",
+      "Stay at Hotel Inner Circle on Raj Bhavan Road, Somajiguda, Hyderabad. Comfortable rooms & suites, Ice & Spice restaurant and banquet halls. Book direct.",
     images: [
       "https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/5.Inner%20Circle%20Reception%20Lobby.jpg",
     ],

@@ -2,23 +2,22 @@ import React from 'react'
 import ImageGallery from './Gallery'
 import Image from 'next/image'
 export const metadata = {
-  title: "Photo Gallery | Hotel Inner Circle – Rooms, Banquet & Lobby | Hyderabad",
+  title: "Photo Gallery – Rooms, Banquet & Dining | Hotel Inner Circle",
   description:
-    "Browse the photo gallery of Hotel Inner Circle, Somajiguda Hyderabad. View images of our luxury rooms, elegant banquet halls, reception lobby, and hotel interiors.",
+    "View photos of rooms, banquet halls, dining areas and guest moments at Hotel Inner Circle, Somajiguda, Hyderabad. See the hotel before you book.",
   keywords: [
+    "Hotel Inner Circle photos",
+    "hotel rooms photos Hyderabad",
+    "banquet hall photos Somajiguda",
     "Hotel Inner Circle gallery",
-    "hotel photos Hyderabad",
-    "hotel room images Hyderabad",
-    "banquet hall photos Hyderabad",
-    "Hotel Inner Circle Somajiguda photos",
   ],
   alternates: {
     canonical: "https://hotelinnercircle.in/gallery.php",
   },
   openGraph: {
-    title: "Photo Gallery | Hotel Inner Circle Hyderabad",
+    title: "Photo Gallery – Rooms, Banquet & Dining | Hotel Inner Circle",
     description:
-      "Explore photos of luxury rooms, banquet halls, and hotel facilities at Hotel Inner Circle, Somajiguda Hyderabad.",
+      "View photos of rooms, banquet halls, dining areas and guest moments at Hotel Inner Circle, Somajiguda, Hyderabad. See the hotel before you book.",
     url: "https://hotelinnercircle.in/gallery.php",
     siteName: "Hotel Inner Circle",
     images: [
@@ -34,9 +33,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Photo Gallery | Hotel Inner Circle Hyderabad",
+    title: "Photo Gallery – Rooms, Banquet & Dining | Hotel Inner Circle",
     description:
-      "View photos of rooms, banquet halls, and hotel facilities at Hotel Inner Circle, Somajiguda Hyderabad.",
+      "View photos of rooms, banquet halls, dining areas and guest moments at Hotel Inner Circle, Somajiguda, Hyderabad. See the hotel before you book.",
     images: [
       "https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/5.Inner%20Circle%20Reception%20Lobby.jpg",
     ],

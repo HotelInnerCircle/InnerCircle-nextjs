@@ -1,17 +1,23 @@
 import React from 'react'
 import ContactPage from './contact'
 export const metadata = {
-  title: "Contact Us | Hotel Inner Circle Hyderabad",
+  title: "Contact & Location – Hotel Inner Circle Somajiguda",
   description:
-    "Contact Hotel Inner Circle, Somajiguda Hyderabad for room reservations, events, and enquiries. Call +91 9951699516 or email info@hotelinnercircle.in.",
+    "Contact Hotel Inner Circle, Raj Bhavan Road, Somajiguda, Hyderabad 500082. Call +91 99516 99516 for room bookings, banquet enquiries and directions.",
+  keywords: [
+    "Hotel Inner Circle contact number",
+    "Hotel Inner Circle address",
+    "hotel Raj Bhavan Road Somajiguda",
+    "hotel booking phone Hyderabad",
+  ],
   alternates: {
-    canonical: "https://hotelinnercircle.in/contact",
+    canonical: "https://hotelinnercircle.in/contact.php",
   },
   openGraph: {
-    title: "Contact Us | Hotel Inner Circle",
+    title: "Contact & Location – Hotel Inner Circle Somajiguda",
     description:
-      "Reach out to Hotel Inner Circle for bookings, events, and assistance. Located at Somajiguda, Hyderabad.",
-    url: "https://hotelinnercircle.in/contact",
+      "Contact Hotel Inner Circle, Raj Bhavan Road, Somajiguda, Hyderabad 500082. Call +91 99516 99516 for room bookings, banquet enquiries and directions.",
+    url: "https://hotelinnercircle.in/contact.php",
     siteName: "Hotel Inner Circle",
     images: [
       {
@@ -25,9 +31,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | Hotel Inner Circle",
+    title: "Contact & Location – Hotel Inner Circle Somajiguda",
     description:
-      "Get in touch with Hotel Inner Circle Hyderabad for reservations and enquiries.",
+      "Contact Hotel Inner Circle, Raj Bhavan Road, Somajiguda, Hyderabad 500082. Call +91 99516 99516 for room bookings, banquet enquiries and directions.",
     images: ["/Deluxe-King.avif"],
   },
 };

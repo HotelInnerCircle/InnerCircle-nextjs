@@ -2,27 +2,25 @@ import EventHero from "@/app/components/EventHero";
 import ServicesSwiper from "@/app/components/ServicesSwiper";
 
 export const metadata = {
-  title: "Banquet Halls & Private Dining in Hyderabad | Hotel Inner Circle",
+  title: "Banquet Halls in Somajiguda, Hyderabad | Hotel Inner Circle",
   description:
-    "Host weddings, corporate events, birthday parties, and private dining at Hotel Inner Circle, Somajiguda Hyderabad. Elegant banquet halls with professional hospitality and in-house catering.",
+    "Host weddings, corporate events and family gatherings in elegant banquet halls and private dining spaces at Hotel Inner Circle, Somajiguda. Enquire now.",
   keywords: [
-    "banquet hall Hyderabad",
     "banquet hall Somajiguda",
-    "wedding venue Hyderabad",
+    "banquet halls Hyderabad",
+    "wedding venue Somajiguda",
     "corporate event venue Hyderabad",
     "private dining Hyderabad",
+    "party hall Somajiguda",
     "Hotel Inner Circle banquet",
-    "event hall Hyderabad",
-    "reception hall Hyderabad",
-    "party venue Hyderabad",
   ],
   alternates: {
     canonical: "https://hotelinnercircle.in/banqueting-halls-&-private-dining",
   },
   openGraph: {
-    title: "Banquet Halls & Private Dining | Hotel Inner Circle Hyderabad",
+    title: "Banquet Halls in Somajiguda, Hyderabad | Hotel Inner Circle",
     description:
-      "Plan your perfect event at Hotel Inner Circle. Elegant banquet halls for weddings, corporate meetings, and private dining in Somajiguda, Hyderabad.",
+      "Host weddings, corporate events and family gatherings in elegant banquet halls and private dining spaces at Hotel Inner Circle, Somajiguda. Enquire now.",
     url: "https://hotelinnercircle.in/banqueting-halls-&-private-dining",
     siteName: "Hotel Inner Circle",
     images: [
@@ -38,9 +36,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Banquet Halls & Private Dining | Hotel Inner Circle Hyderabad",
+    title: "Banquet Halls in Somajiguda, Hyderabad | Hotel Inner Circle",
     description:
-      "Elegant banquet halls for weddings, corporate events, and private dining at Hotel Inner Circle, Somajiguda Hyderabad.",
+      "Host weddings, corporate events and family gatherings in elegant banquet halls and private dining spaces at Hotel Inner Circle, Somajiguda. Enquire now.",
     images: [
       "https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/9.Inner%20Circle%20Influence.%20Banquet%20Hall.jpg",
     ],

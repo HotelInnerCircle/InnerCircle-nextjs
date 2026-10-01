@@ -1,23 +1,23 @@
 import Image from "next/image";
 
 export const metadata = {
-  title: "About Us | Hotel Inner Circle – Somajiguda, Hyderabad",
+  title: "About Hotel Inner Circle | Somajiguda, Hyderabad",
   description:
-    "Learn about Hotel Inner Circle – a smart, affordable, and elegant hotel in Somajiguda, Hyderabad. Discover our story, values, and commitment to exceptional hospitality.",
+    "Know more about Hotel Inner Circle, a hotel on Raj Bhavan Road, Somajiguda, Hyderabad, offering warm hospitality, modern rooms, dining and event spaces.",
   keywords: [
-    "about Hotel Inner Circle",
     "Hotel Inner Circle Hyderabad",
-    "hotel Somajiguda",
-    "affordable luxury hotel Hyderabad",
-    "business hotel Hyderabad",
+    "about Hotel Inner Circle",
+    "hotel Somajiguda Hyderabad",
+    "Raj Bhavan Road hotel",
+    "Hyderabad hotel",
   ],
   alternates: {
     canonical: "https://hotelinnercircle.in/about-us",
   },
   openGraph: {
-    title: "About Us | Hotel Inner Circle – Somajiguda, Hyderabad",
+    title: "About Hotel Inner Circle | Somajiguda, Hyderabad",
     description:
-      "Hotel Inner Circle is a smart and affordable business hotel in Somajiguda, Hyderabad, offering elegant interiors and award-winning hospitality.",
+      "Know more about Hotel Inner Circle, a hotel on Raj Bhavan Road, Somajiguda, Hyderabad, offering warm hospitality, modern rooms, dining and event spaces.",
     url: "https://hotelinnercircle.in/about-us",
     siteName: "Hotel Inner Circle",
     images: [
@@ -33,9 +33,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Us | Hotel Inner Circle – Somajiguda, Hyderabad",
+    title: "About Hotel Inner Circle | Somajiguda, Hyderabad",
     description:
-      "Discover the story behind Hotel Inner Circle – affordable luxury and warm hospitality in Hyderabad.",
+      "Know more about Hotel Inner Circle, a hotel on Raj Bhavan Road, Somajiguda, Hyderabad, offering warm hospitality, modern rooms, dining and event spaces.",
     images: [
       "https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/5.Inner%20Circle%20Reception%20Lobby.jpg",
     ],

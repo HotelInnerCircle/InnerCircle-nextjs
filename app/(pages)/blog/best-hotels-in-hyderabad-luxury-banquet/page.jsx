@@ -22,33 +22,23 @@ import { BsBuildings, BsArrowRightCircleFill } from 'react-icons/bs';
 import { GiPathDistance } from 'react-icons/gi';
 
 export const metadata = {
-  title:
-    'Best Hotels in Hyderabad for Luxury Stay & Banquet Halls | Hotel Inner Circle',
+  title: 'Best Hotels in Hyderabad for Luxury Stay & Banquets',
   description:
-    'Looking for the best hotels in Hyderabad with luxury stay and banquet halls? Hotel Inner Circle offers elegant rooms, professional hospitality, and well-equipped banquet facilities for weddings, corporate events, and family gatherings.',
+    'Looking for a Hyderabad hotel with elegant banquet halls? See why Hotel Inner Circle suits weddings, corporate events and family gatherings.',
   keywords: [
-    'best hotels in hyderabad',
-    'hotels with banquet hall hyderabad',
-    'luxury hotel hyderabad',
-    'banquet hall hyderabad',
-    'hotel for wedding hyderabad',
-    'corporate event hotel hyderabad',
-    'hotel inner circle banquet',
-    'event venue hyderabad',
-    'wedding venue hyderabad',
-    'hotel with conference room hyderabad',
-    'luxury stay hyderabad',
-    'hotel and banquet hyderabad',
-    'best banquet hall hyderabad',
-    'hotel for family gathering hyderabad',
+    'best hotels in Hyderabad',
+    'luxury hotel Hyderabad',
+    'hotel with banquet hall Hyderabad',
+    'wedding venue Hyderabad',
+    'corporate event hotel Hyderabad',
   ],
   alternates: {
     canonical: 'https://hotelinnercircle.in/blog/best-hotels-in-hyderabad-luxury-banquet',
   },
   openGraph: {
-    title: 'Best Hotels in Hyderabad for Luxury Stay & Banquet Halls',
+    title: 'Best Hotels in Hyderabad for Luxury Stay & Banquets',
     description:
-      'Hotel Inner Circle offers elegant accommodation, professional hospitality, and well-equipped banquet facilities for all occasions in Hyderabad.',
+      'Looking for a Hyderabad hotel with elegant banquet halls? See why Hotel Inner Circle suits weddings, corporate events and family gatherings.',
     url: 'https://hotelinnercircle.in/blog/best-hotels-in-hyderabad-luxury-banquet',
     siteName: 'Hotel Inner Circle',
     images: [
@@ -67,9 +57,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Hotels in Hyderabad for Luxury Stay & Banquet Halls',
+    title: 'Best Hotels in Hyderabad for Luxury Stay & Banquets',
     description:
-      'Hotel Inner Circle offers elegant accommodation and well-equipped banquet facilities for all occasions in Hyderabad.',
+      'Looking for a Hyderabad hotel with elegant banquet halls? See why Hotel Inner Circle suits weddings, corporate events and family gatherings.',
     images: [
       'https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/9.Inner%20Circle%20Influence.%20Banquet%20Hall.jpg',
     ],

@@ -7,25 +7,22 @@ import Blog from '@/lib/models/Blog';
 export const dynamic = 'force-dynamic';
 
 export const metadata = {
-  title: 'Hotel Blog – Travel Tips & Guides for Hyderabad | Hotel Inner Circle',
+  title: 'Hyderabad Travel Tips & Hotel Guides | Hotel Inner Circle',
   description:
-    'Read hotel guides, travel tips, and local insights for your perfect stay in Hyderabad. Explore articles about hotels in Somajiguda, banquet halls, and more from Hotel Inner Circle.',
+    'Travel tips, hotel guides and local insights for your Hyderabad stay. Read articles from Hotel Inner Circle, Somajiguda, near Punjagutta.',
   keywords: [
-    'hotel inner circle blog',
-    'hyderabad hotel guide',
-    'hotels in somajiguda hyderabad',
-    'best hotels hyderabad',
-    'banquet hall hyderabad',
-    'travel tips hyderabad',
-    'hotel tips hyderabad',
+    'Hyderabad hotel guide',
+    'Hyderabad travel tips',
+    'Somajiguda travel guide',
+    'where to stay in Hyderabad',
   ],
   alternates: {
     canonical: 'https://hotelinnercircle.in/blog',
   },
   openGraph: {
-    title: 'Hotel Blog – Travel Tips & Guides for Hyderabad | Hotel Inner Circle',
+    title: 'Hyderabad Travel Tips & Hotel Guides | Hotel Inner Circle',
     description:
-      'Explore hotel guides and travel tips for Hyderabad from Hotel Inner Circle.',
+      'Travel tips, hotel guides and local insights for your Hyderabad stay. Read articles from Hotel Inner Circle, Somajiguda, near Punjagutta.',
     url: 'https://hotelinnercircle.in/blog',
     siteName: 'Hotel Inner Circle',
     images: [
@@ -41,9 +38,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hotel Blog – Travel Tips & Guides for Hyderabad | Hotel Inner Circle",
+    title: 'Hyderabad Travel Tips & Hotel Guides | Hotel Inner Circle',
     description:
-      "Read hotel guides, travel tips, and local insights for your perfect stay in Hyderabad from Hotel Inner Circle.",
+      'Travel tips, hotel guides and local insights for your Hyderabad stay. Read articles from Hotel Inner Circle, Somajiguda, near Punjagutta.',
     images: [
       "https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/5.Inner%20Circle%20Reception%20Lobby.jpg",
     ],

@@ -6,6 +6,21 @@ import { BsArrowRightCircleFill } from 'react-icons/bs';
 import { ConnectDB } from '@/lib/config/db';
 import Blog from '@/lib/models/Blog';
 
+// Fixed SEO metadata for specific DB-driven posts; takes precedence over the admin-entered values.
+const SEO_OVERRIDES = {
+  'where-is-hotel-inner-circle-located': {
+    title: 'Where Is Hotel Inner Circle Located? Location Guide',
+    description:
+      'Hotel Inner Circle is on Raj Bhavan Road, Somajiguda, Hyderabad, close to business hubs, hospitals, shopping and attractions. See the full location guide.',
+    keywords: [
+      'Hotel Inner Circle location',
+      'hotel Raj Bhavan Road Somajiguda',
+      'how to reach Hotel Inner Circle',
+      'hotel near Punjagutta',
+    ],
+  },
+};
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
@@ -13,15 +28,16 @@ export async function generateMetadata({ params }) {
     const blog = await Blog.findOne({ slug, published: true }).lean();
     if (!blog) return { title: 'Blog Not Found' };
 
-    const seoTitle = blog.metaTitle || blog.title;
-    const seoDesc = blog.metaDescription || blog.excerpt;
+    const override = SEO_OVERRIDES[blog.slug];
+    const seoTitle = override?.title || blog.metaTitle || blog.title;
+    const seoDesc = override?.description || blog.metaDescription || blog.excerpt;
     const seoImage = blog.img;
     const canonical = blog.canonicalUrl || `https://hotelinnercircle.in/blog/${blog.slug}`;
 
     return {
-      title: `${seoTitle} | Hotel Inner Circle`,
+      title: override ? seoTitle : `${seoTitle} | Hotel Inner Circle`,
       description: seoDesc,
-      keywords: blog.metaKeywords || undefined,
+      keywords: override?.keywords || blog.metaKeywords || undefined,
       alternates: { canonical },
       openGraph: {
         title: seoTitle,

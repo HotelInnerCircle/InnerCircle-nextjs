@@ -21,33 +21,23 @@ import { BsBuildings, BsArrowRightCircleFill } from 'react-icons/bs';
 import { GiPathDistance } from 'react-icons/gi';
 
 export const metadata = {
-  title:
-    'Hotels in Somajiguda Hyderabad – Comfortable Stay Near Key Locations | Hotel Inner Circle',
+  title: 'Hotels in Somajiguda Hyderabad – Stay Near Key Spots',
   description:
-    'Looking for hotels in Somajiguda Hyderabad? Hotel Inner Circle offers comfortable rooms, premium amenities, and excellent connectivity to business districts, tourist spots, and shopping areas.',
+    'Why Somajiguda is one of Hyderabad\'s best-connected areas, and why Hotel Inner Circle suits business travellers, families and tourists.',
   keywords: [
-    'hotels in somajiguda hyderabad',
-    'hotel in somajiguda',
-    'budget hotel somajiguda',
-    'comfortable stay somajiguda',
-    'hotel near punjagutta hyderabad',
-    'hotel near banjara hills hyderabad',
-    'business hotel hyderabad',
-    'hotel inner circle somajiguda',
-    'affordable hotel hyderabad',
-    'hotels near ameerpet hyderabad',
-    'hotel near begumpet hyderabad',
-    'family hotel hyderabad',
-    'hotel near hussain sagar',
-    'somajiguda accommodation',
+    'hotels in Somajiguda Hyderabad',
+    'stay in Somajiguda',
+    'hotel near Punjagutta',
+    'hotels near Raj Bhavan Road',
+    'hotel for business travellers Hyderabad',
   ],
   alternates: {
     canonical: 'https://hotelinnercircle.in/blog/hotels-in-somajiguda-hyderabad',
   },
   openGraph: {
-    title: 'Hotels in Somajiguda Hyderabad – Comfortable Stay Near Key Locations',
+    title: 'Hotels in Somajiguda Hyderabad – Stay Near Key Spots',
     description:
-      'Hotel Inner Circle in Somajiguda offers comfortable rooms, professional hospitality, and excellent connectivity. Ideal for business and leisure travelers.',
+      'Why Somajiguda is one of Hyderabad\'s best-connected areas, and why Hotel Inner Circle suits business travellers, families and tourists.',
     url: 'https://hotelinnercircle.in/blog/hotels-in-somajiguda-hyderabad',
     siteName: 'Hotel Inner Circle',
     images: [
@@ -66,9 +56,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Hotels in Somajiguda Hyderabad – Comfortable Stay Near Key Locations',
+    title: 'Hotels in Somajiguda Hyderabad – Stay Near Key Spots',
     description:
-      'Hotel Inner Circle in Somajiguda offers comfortable rooms, professional hospitality, and excellent connectivity.',
+      'Why Somajiguda is one of Hyderabad\'s best-connected areas, and why Hotel Inner Circle suits business travellers, families and tourists.',
     images: [
       'https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/5.Inner%20Circle%20Reception%20Lobby.jpg',
     ],

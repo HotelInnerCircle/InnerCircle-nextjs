@@ -2,24 +2,24 @@ import React from 'react'
 import Menu from './Menu'
 import Image from 'next/image'
 export const metadata = {
-  title: "Ice & Spice Restaurant Menu | Hotel Inner Circle Hyderabad",
+  title: "Ice & Spice Restaurant in Somajiguda | Hotel Inner Circle",
   description:
-    "Explore the Ice & Spice restaurant menu at Hotel Inner Circle, Somajiguda Hyderabad. Enjoy delicious Indian and continental dishes, beverages, and a premium in-house dining experience.",
+    "Dine at Ice & Spice, the in-house restaurant at Hotel Inner Circle, Somajiguda. Enjoy Indian and continental dishes, beverages and premium dining.",
   keywords: [
-    "Ice and Spice restaurant Hyderabad",
+    "restaurant in Somajiguda Hyderabad",
+    "Ice & Spice restaurant",
+    "restaurants near Punjagutta",
+    "Indian restaurant Somajiguda",
+    "continental restaurant Hyderabad",
     "Hotel Inner Circle restaurant",
-    "restaurant menu Somajiguda",
-    "in-house dining Hyderabad",
-    "hotel restaurant Hyderabad",
-    "dining Hotel Inner Circle",
   ],
   alternates: {
     canonical: "https://hotelinnercircle.in/ice_spice.php",
   },
   openGraph: {
-    title: "Ice & Spice Restaurant Menu | Hotel Inner Circle Hyderabad",
+    title: "Ice & Spice Restaurant in Somajiguda | Hotel Inner Circle",
     description:
-      "Browse the Ice & Spice menu and enjoy a premium in-house dining experience at Hotel Inner Circle, Somajiguda Hyderabad.",
+      "Dine at Ice & Spice, the in-house restaurant at Hotel Inner Circle, Somajiguda. Enjoy Indian and continental dishes, beverages and premium dining.",
     url: "https://hotelinnercircle.in/ice_spice.php",
     siteName: "Hotel Inner Circle",
     images: [
@@ -35,9 +35,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ice & Spice Restaurant | Hotel Inner Circle Hyderabad",
+    title: "Ice & Spice Restaurant in Somajiguda | Hotel Inner Circle",
     description:
-      "Enjoy premium in-house dining at the Ice & Spice restaurant, Hotel Inner Circle, Somajiguda Hyderabad.",
+      "Dine at Ice & Spice, the in-house restaurant at Hotel Inner Circle, Somajiguda. Enjoy Indian and continental dishes, beverages and premium dining.",
     images: [
       "https://ik.imagekit.io/b7gayfw2v/Gallery/banquetHall/5.Inner%20Circle%20Reception%20Lobby.jpg",
     ],
