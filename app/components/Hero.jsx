@@ -28,7 +28,7 @@ export default function Hero() {
         playsInline
         className="absolute inset-0 w-full h-full object-cover object-center -z-10 "
       >
-        <source src="/RHR_Festive_LandingPage_Atrium-1.mp4" type="video/mp4" />
+        <source src="/HIC_Hero_Banner.mp4" type="video/mp4" />
       </video>
 
       {/* Gradient Overlay */}
