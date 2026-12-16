@@ -1,11 +1,7 @@
 
-import Hero from './components/Hero';
-import RoomsSection from './components/RoomsSection';
-import AboutSection from './components/AboutSection';
-import TestimonialSection from './components/TestimonialSection';
-import BlogPreview from './components/BlogPreview';
+import HomePage from './components/home/HomePage';
 
-import ImageGallery from './(pages)/gallery.php/Gallery';
+export const revalidate = 3600;
 
 export const metadata = {
   title: "Hotel in Somajiguda, Hyderabad | Hotel Inner Circle",
@@ -63,15 +59,5 @@ export const metadata = {
 
 
 export default function Home() {
-  return (
-    <>
-      <Hero />
-      <RoomsSection />
-      <AboutSection />
-      <ImageGallery />
-      {/* <InstagramPost /> */}
-      <BlogPreview />
-      <TestimonialSection />
-    </>
-  );
+  return <HomePage />;
 }

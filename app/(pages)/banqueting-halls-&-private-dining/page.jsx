@@ -1,5 +1,4 @@
-import EventHero from "@/app/components/EventHero";
-import ServicesSwiper from "@/app/components/ServicesSwiper";
+import BanquetsPage from "@/app/components/banquets/BanquetsPage";
 
 export const metadata = {
   title: "Banquet Halls in Somajiguda, Hyderabad | Hotel Inner Circle",
@@ -56,10 +55,5 @@ export const metadata = {
 };
 
 export default function Page() {
-  return (
-    <div className="mt-30">
-      <EventHero />
-      <ServicesSwiper />
-    </div>
-  );
+  return <BanquetsPage />;
 }

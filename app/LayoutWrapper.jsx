@@ -1,8 +1,8 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import SiteHeader from "./components/site/SiteHeader";
+import SiteFooter from "./components/site/SiteFooter";
 import { Toaster } from "react-hot-toast";
 
 export default function LayoutWrapper({ children }) {
@@ -13,11 +13,11 @@ export default function LayoutWrapper({ children }) {
     <div className={`min-h-screen flex flex-col `}>
       <Toaster position="top-center" />
 
-      {!isAdminRoute && <Navbar />}
+      {!isAdminRoute && <SiteHeader />}
 
       <main className="grow">{children}</main>
 
-      {!isAdminRoute && <Footer />}
+      {!isAdminRoute && <SiteFooter />}
     </div>
   );
 }

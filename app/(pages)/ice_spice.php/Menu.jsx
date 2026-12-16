@@ -785,24 +785,8 @@ export default function Menu() {
   return (
     <div className="w-full min-h-screen bg-white text-black pb-24 px-6">
 
-      {/* 🍽 HEADER */}
-      <div className="container mx-auto text-center pt-10 mb-6">
-        {loading ? (
-          <>
-            <Skeleton width={320} height={50} className="mx-auto" />
-            <Skeleton width={280} height={20} className="mx-auto mt-3" />
-          </>
-        ) : (
-          <>
-            <h1 className="text-5xl md:text-6xl font-black text-[#e8c27d] uppercase">
-              Menu <span className="text-black">Recipe</span>
-            </h1>
-            <p className="text-gray-500 mt-3 text-lg max-w-xl mx-auto">
-              A premium dining experience with handcrafted dishes.
-            </p>
-          </>
-        )}
-      </div>
+      {/* Section heading is rendered by DiningPage */}
+      <div className="pt-10" />
 
       {/* 🔍 SEARCH BAR */}
       <div className="max-w-xl mx-auto mb-8">
