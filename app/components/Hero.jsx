@@ -34,18 +34,6 @@ export default function Hero() {
       {/* Gradient Overlay */}
       <div className="absolute inset-0 bg-linear-to-b from-black/20 via-black/40 to-black/60 -z-10"></div>
 
-      {/* HERO CONTENT */}
-      <div className="absolute top-[47%] left-1/2 -translate-x-1/2 text-center text-white w-full px-4">
-        <h1 className="text-4xl md:text-6xl font-[BodoniModa] font-bold leading-tight drop-shadow-2xl">
-          Stay in Comfort,
-          <br /> Book with Confidence
-        </h1>
-
-        {/* <button className="mt-7 px-8 py-3 border border-white rounded-md hover:bg-white hover:text-black duration-300 font-medium">
-          About More
-        </button> */}
-      </div>
-
       {/* BOOKING SYSTEM */}
       {/* {loading ? (
        
